@@ -29,8 +29,13 @@ gallery:
 # --- Contenido en español --------------------------------------------------
 es:
   tagline: "Predice Vp/Vs donde no hay registro sónico, con ecuaciones explícitas."
-  intro: "Descubre ecuaciones de forma cerrada para Vp y Vs a partir de propiedades derivadas de registros convencionales, para usar en flujos de trabajo sísmicos, de geomodelado y de yacimiento en pozos sin sónico."
-  problem: "El registro sónico no se adquiere en todos los pozos por costo. Sin Vp/Vs, la caracterización elástica y los flujos sísmicos pierden calidad en zonas clave del activo. Los modelos de caja negra no se pueden contrastar con la teoría de física de rocas y pueden fallar sin aviso fuera de su rango de entrenamiento."
+  intro: "Descubre ecuaciones de forma cerrada para Vp y Vs a partir de propiedades derivadas
+  de registros convencionales, para usar en flujos de trabajo sísmicos, de geomodelado y de yacimiento
+   en pozos sin registro sónico."
+  problem: "El registro sónico no se adquiere en todos los pozos por costo. Sin Vp/Vs, la caracterización
+  elástica y los flujos sísmicos pierden calidad en zonas clave del activo.
+  Los modelos de caja negra no se pueden contrastar con la teoría de física de rocas y
+  pueden fallar sin aviso fuera de su rango de entrenamiento."
   inputs:
     - "Registros convencionales (GR, RHOB, NPHI, resistividad) como insumo de partida"
     - "Propiedades derivadas que usa la ecuación: Vsh, Vsand, Vcarb, porosidad, Sw y presión efectiva (ΔP)"
@@ -40,7 +45,7 @@ es:
     - "Curvas sintéticas de Vp y Vs por pozo"
     - "Relaciones Vp/Vs consistentes con la teoría de física de rocas"
   benefits:
-    - "Habilita flujos sísmicos y de caracterización elástica en pozos sin sónico"
+    - "Habilita flujos sísmicos y de caracterización elástica en pozos sin registro sónico"
     - "Reduce necesidad de adquirir registros nuevos"
     - "Curvas físicamente consistentes y auditables: la ecuación es el modelo y la explicación"
     - "Despliegue sin ejecutable de ML: se evalúa en una línea, en una hoja de cálculo o en un geomodelador"
@@ -69,7 +74,7 @@ en:
     - "Synthetic Vp and Vs curves per well"
     - "Vp/Vs relationships consistent with rock-physics theory"
   benefits:
-    - "Enables seismic and elastic characterization workflows in wells without sonic"
+    - "Enables seismic and elastic characterization workflows in wells without sonic logs"
     - "Reduces need to acquire new logs"
     - "Physically consistent, auditable curves: the equation is the model and the explanation"
     - "Deployment without an ML runtime: evaluates in one line, in a spreadsheet or a geomodeler"

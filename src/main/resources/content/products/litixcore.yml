@@ -30,8 +30,13 @@ gallery:
 # --- Contenido en español --------------------------------------------------
 es:
   tagline: "Permeabilidad, litología y unidades de flujo desde registros y NMR, con razonamiento verificable."
-  intro: "Aplica ML anclado en petrofísica sobre registros convencionales, NMR e índices de imagen para estimar permeabilidad, clasificar litología y definir unidades de flujo, y revisa el razonamiento de cada modelo contra la teoría petrofísica antes de usarlo."
-  problem: "Las transformaciones porosidad–permeabilidad y los crossplots de una variable asumen relaciones simples que los yacimientos reales no cumplen: en carbonatos, la misma porosidad puede dar permeabilidades que difieren en órdenes de magnitud por diagénesis, vúgulos y fracturas. La litología y las facies de flujo dependen de interacciones no lineales entre minerales, fluidos y geometría de poro."
+  intro: "Aplica ML anclado en petrofísica sobre registros convencionales, NMR e índices de imagen para estimar
+  permeabilidad, clasificar litología y definir unidades de flujo, y revisa el razonamiento de cada modelo
+  contra la teoría petrofísica antes de usarlo."
+  problem: "Las transformaciones porosidad–permeabilidad y los crossplots de una variable asumen
+  relaciones simples que los yacimientos reales no tienen. Un ejemplo: en carbonatos, la misma porosidad
+  puede dar permeabilidades que difieren en órdenes de magnitud por diagénesis, vúgulos y fracturas.
+  La litología y las facies de flujo dependen de interacciones no lineales entre minerales, fluidos y geometría de poro."
   inputs:
     - "Registros convencionales (GR, RHOB, NPHI, DT, PEF, resistividad)"
     - "Particiones de tamaño de poro NMR (T2), índice de fluido libre y Swirr"
@@ -43,7 +48,7 @@ es:
     - "Facies y unidades de flujo por NMR, incluidas barreras delgadas"
     - "Explicación SHAP de cada predicción para su verificación"
   benefits:
-    - "Mejor tipificación de roca, definición de unidades de flujo y estimaciones de permeabilidad para el modelo de yacimiento"
+    - "Mejor tipificación de roca, definición de unidades de flujo y estimaciones de permeabilidad para el modelo del yacimiento"
     - "Estimaciones confiables en carbonatos heterogéneos, donde fallan las transformaciones simples"
     - "Clasificación litológica rápida y consistente en cientos de pozos"
     - "Resultados auditables variable por variable"
@@ -61,8 +66,12 @@ es:
 # --- Contenido en inglés ---------------------------------------------------
 en:
   tagline: "Permeability, lithology and flow units from logs and NMR, with verifiable reasoning."
-  intro: "Applies petrophysics-anchored ML to conventional logs, NMR and image-log indices to estimate permeability, classify lithology and define flow units, and checks each model's reasoning against petrophysical theory before it is used."
-  problem: "Porosity–permeability transforms and single-variable crossplots assume simple relationships that real reservoirs do not follow: in carbonates, the same porosity can give permeabilities that differ by orders of magnitude because of diagenesis, vugs and fractures. Lithology and flow facies depend on non-linear interactions between minerals, fluids and pore geometry."
+  intro: "Applies petrophysics-anchored ML to conventional logs, NMR and image-log indices to estimate permeability,
+  classify lithology and define flow units, and checks each model's reasoning against petrophysical theory before it is used."
+  problem: "Porosity–permeability transforms and single-variable crossplots assume simple relationships that real
+  reservoirs do not have. As an example: in carbonates, the same porosity can give permeabilities that differ
+  by orders of magnitude because of diagenesis, vugs and fractures.
+  Lithology and flow facies depend on non-linear interactions between minerals, fluids and pore geometry."
   inputs:
     - "Conventional logs (GR, RHOB, NPHI, DT, PEF, resistivity)"
     - "NMR T2 pore-size partitions, free-fluid index and Swirr"

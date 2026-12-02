@@ -26,8 +26,12 @@ gallery:
 # --- Contenido en español --------------------------------------------------
 es:
   tagline: "Facies desde registros de pozo que respetan la geología."
-  intro: "Lleva las facies descritas en núcleo a pozos sin núcleo con aprendizaje automático anclado en petrofísica y estratigrafía, y las valida en pozos que el modelo nunca vio."
-  problem: "El núcleo describe facies en pocos pozos, mientras los registros existen en casi todos. La interpretación manual es lenta e inconsistente entre intérpretes, y la IA convencional puede ser precisa en validación aleatoria pero colocar facies imposibles, o parpadear entre facies cada media pie, en un pozo nuevo."
+  intro: "Lleva las facies descritas en núcleo a pozos sin núcleo con aprendizaje automático anclado
+  en petrofísica y estratigrafía, y las valida en pozos que el modelo nunca vio."
+  problem: "El núcleo describe facies en pocos pozos, mientras los registros existen en casi todos.
+  La interpretación manual es lenta e inconsistente entre intérpretes, y la IA convencional
+  puede ser precisa en validación aleatoria pero colocar facies imposibles,
+  o parpadear entre facies cada medio pie, en un pozo nuevo."
   inputs:
     - "Registros convencionales (GR, resistividad, neutrón-densidad, PE)"
     - "Facies descritas en núcleo y láminas delgadas de pozos calibrados"

@@ -27,9 +27,12 @@ gallery:
   - img_3.webp
 # --- Contenido en español --------------------------------------------------
 es:
-  tagline: "Genera curvas de tiempo de tránsito (DT) en pozos sin sónico, con una ecuación que se puede leer."
-  intro: "Descubre mediante regresión simbólica una fórmula explícita de DT compresional a partir de NPHI, RHOB, GR, RT y PEF, para calibración de porosidad, amarre sísmico y correlación entre pozos."
-  problem: "El sónico es costoso de adquirir y suele faltar en pozos antiguos, lo que limita la calibración de porosidad, la correlación entre pozos y el amarre con la sísmica en sectores clave. Los modelos de caja negra predicen bien, pero no explican por qué, y las correlaciones clásicas pueden fallar fuera de su rango."
+  tagline: "Genera curvas de tiempo de tránsito (DT) en pozos sin registro sónico, con una ecuación que se puede leer."
+  intro: "Descubre mediante regresión simbólica una fórmula explícita de DT compresional a partir de NPHI,
+  RHOB, GR, RT y PEF, para calibración de porosidad, amarre sísmico y correlación entre pozos."
+  problem: "El sónico es costoso de adquirir y suele faltar en pozos antiguos, lo que limita la calibración de porosidad,
+  la correlación entre pozos y el amarre con la sísmica en sectores clave.
+  Los modelos de caja negra predicen bien, pero no explican por qué, y las correlaciones clásicas pueden fallar fuera de su rango."
   inputs:
     - "Registros convencionales de pozo (NPHI, RHOB, GR, RT, PEF)"
     - "Curvas de DT existentes para calibración"
