@@ -32,7 +32,7 @@ es:
   outputs:
     - "Oportunidades de campo clasificadas (recompletación, cierre de agua, estimulación, infill)"
     - "Ecuaciones explícitas de producción con bandas de incertidumbre"
-    - "Candidatos clasificados en 1 clic desde datos crudos"
+    - "Candidatos clasificados en un click partiendo de datos crudos"
   benefits:
     - "Menor producción diferida"
     - "Vida útil extendida de pozos"
@@ -60,7 +60,7 @@ en:
     - "Explicit production equations with uncertainty bands"
     - "One-click ranked candidates from raw data"
   benefits:
-    - "reduced deferred production"
+    - "Reduced deferred production"
     - "Extended well life"
     - "Traceable decisions with explicit equations"
   evidence:
