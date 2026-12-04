@@ -1,0 +1,15 @@
+User-agent: *
+Allow: /
+
+# No rastrear rutas privadas (subidas de archivos, panel admin, APIs)
+Disallow: /uploads/
+Disallow: /admin/
+
+# NOTA: las páginas /inversionistas, /amigosyfamilia, /primera_emision,
+# /segunda_emision, /brochure y /brochure-en NO se listan aquí.
+# Su exclusión de Google se hace vía <meta name="robots" content="noindex">
+# en el HTML, que ya está implementado en SeoAdvice (Camino A).
+# Si se pusieran con Disallow, Google no podría crawlear el HTML
+# y jamás vería el noindex → seguirían indexadas.
+
+Sitemap: https://www.geopetrolitixai.pro/sitemap.xml
