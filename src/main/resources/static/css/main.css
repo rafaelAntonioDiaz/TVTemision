@@ -307,4 +307,9 @@ body {
 }
 @media (max-width: 400px) {
     .navbar-gpl .subtitle-contrast { display: none; }
+
+}
+/* Encuadre para fotos del equipo */
+.team-photo {
+    object-position: center 20%;
 }
