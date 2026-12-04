@@ -1,0 +1,90 @@
+name: OptimusPlunger
+domain: produccion
+domainEn: production
+domainLabelEs: "Producción"
+domainLabelEn: "Production"
+slugEs: optimusplunger
+slugEn: optimusplunger
+patent: null
+imageFolder: optimusplunger
+heroImage: hero.webp
+gallery:
+  - fig01.webp
+  - fig02.webp
+  - fig03.webp
+  - fig04.webp
+  - fig05.webp
+  - fig06.webp
+  - fig07.webp
+  - fig08.webp
+  - setpointHeatmap.webp
+  - fossGaul.webp
+  - resultsCompare.webp
+es:
+  tagline: "Vigilancia y optimización de pozos con levantamiento por émbolo, mejorado con aprendizaje automático informado por la física."
+  intro: "Nuestro banco de trabajo convierte datos de ciclo, etiquetas propias y series de alta frecuencia
+  en una clasificación por ciclo y en puntos de operación recomendados. Una capa de aprendizaje automático
+  informado por la física calibra un modelo mecanicista del ciclo a cada pozo y va más allá de las correlaciones clásicas."
+  problem: "La vigilancia del levantamiento por émbolo suele ser reactiva. Los ciclos con carga, desgaste o caída
+  se detectan cuando ya impactaron la producción acumulada, y los modelos puramente basados en datos no capturan
+  la física del ciclo ni las restricciones de signo, lo que limita la detección de oportunidades de optimización."
+  inputs:
+    - "Tabla de ciclos: pozo, tiempo de cierre y presión de revestidor a la apertura"
+    - "Etiquetas propias por ciclo (cualquier nombre de clase)"
+    - "Series de alta frecuencia: pozo, tiempo, presión de revestidor y tubería, tasa de gas, estado de válvula, llegada e inyección"
+    - "Cabecera de pozo: tipo de levantamiento, profundidad, tubería, peso del émbolo, presiones de línea y yacimiento, IP, GLR, inyección y puntos de operación"
+    - "Archivos CSV, Excel, LAS y/o ASCII"
+  outputs:
+    - "Clasificación de cada ciclo (normal, carga, desgaste, caída) aprendida de tus etiquetas"
+    - "Puntos de operación recomendados de cierre, posflujo e inyección"
+    - "Mapa de calor de cambio de líquido por par de cierre y posflujo"
+    - "Verificación Foss–Gaul y factor de carga por ciclo"
+    - "Comparación de enfoques (reglas, ML e híbrido) sobre tus propios datos"
+  benefits:
+    - "Menor producción diferida"
+    - "Mayor vida útil del pozo y del émbolo"
+    - "Decisiones trazables con física explícita y variables por ciclo"
+    - "Puntos de operación respaldados por simulación, no por intuición"
+  evidence:
+    - "Demo sintética disponible bajo solicitud: 10 pozos, 3 en PAGL, 45 días, 8.327 ciclos, 60% etiquetados."
+    - "Exactitud balanceada híbrida de 0,81 y F1 macro de 0,84 con gradient boosting en diez pozos sintéticos dejados fuera por turnos."
+  tech:
+    - "Aprendizaje automático informado por la física (PIML)"
+    - "Modelo mecanicista del ciclo de émbolo calibrado por pozo"
+    - "Criterio Foss–Gaul de presión mínima y factor de carga"
+    - "Híbrido de reglas físicas y aprendizaje automático (random forest / gradient boosting)"
+    - "Variables físicas y de datos con explicabilidad por ciclo"
+en:
+  tagline: "Plunger-lift well surveillance and optimization powered by physics-informed machine learning."
+  intro: "Our workbench turns cycle data, your own labels, and high-frequency series into per-cycle
+  classification and recommended set points. A physics-informed machine learning layer calibrates a
+  mechanistic cycle model to every well and goes beyond classical correlations."
+  problem: "Plunger-lift surveillance is often reactive. Cycles with loading, wear, or fall are detected
+  after they have already impacted cumulative production, and purely data-driven models fail to
+  capture cycle physics or sign constraints, limiting the detection of optimization opportunities."
+  inputs:
+    - "Cycle table: well, shut-in, casing pressure at open"
+    - "Your own per-cycle labels (any class names)"
+    - "High-frequency series: well, time, casing and tubing pressure, gas rate, valve state, arrival, injection"
+    - "Well header: lift type, depth, tubing, plunger weight, line and reservoir pressure, PI, GLR, injection, set points"
+    - "CSV, Excel, LAS, and/or ASCII files"
+  outputs:
+    - "Per-cycle classification (normal, loading, wear, fall) learned from your labels"
+    - "Recommended shut-in, afterflow and injection set points"
+    - "Heat map of liquid change per shut-in and afterflow pair"
+    - "Foss–Gaul check and load factor per cycle"
+    - "Approach comparison (rules, ML and hybrid) on your own data"
+  benefits:
+    - "Reduced deferred production"
+    - "Extended well and plunger life"
+    - "Traceable decisions with explicit physics and per-cycle variables"
+    - "Set points backed by simulation, not intuition"
+  evidence:
+    - "Synthetic demo available on request: 10 wells, 3 on PAGL, 45 days, 8,327 cycles, 60% labelled."
+    - "Hybrid balanced accuracy of 0.81 and macro F1 of 0.84 with gradient boosting on ten synthetic wells held out in turn."
+  tech:
+    - "Physics-informed machine learning (PIML)"
+    - "Mechanistic plunger-cycle model calibrated per well"
+    - "Foss–Gaul minimum-pressure criterion and load factor"
+    - "Hybrid of physics rules and machine learning (random forest / gradient boosting)"
+    - "Physics and data features with per-cycle explainability"
