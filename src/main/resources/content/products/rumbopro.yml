@@ -1,0 +1,90 @@
+name: RumboPro
+domain: geologia-geofisica       # Clave de dominio (ES)
+domainEn: geology-geophysics     # Clave de dominio (EN)
+domainLabelEs: "Geología / Geofísica"
+domainLabelEn: "Geology / Geophysics"
+slugEs: rumbopro
+slugEn: rumbopro
+patent: null
+imageFolder: rumbopro
+heroImage: hero.webp
+gallery:
+  - fig01.webp
+  - fig02.webp
+  - fig03.webp
+  - fig04.webp
+  - fig05.webp
+  - fig06.webp
+  - fig07.webp
+  - fig08.webp
+  - minimumCurvature.webp
+  - logTracksMD.webp
+  - logTracksTVDSS.webp
+  - syntheticSonic.webp
+  - tvdResults.webp
+es:
+  tagline: "Registros de pozo en profundidad vertical verdadera, con curvatura mínima y aprendizaje automático informado por la física."
+  intro: "Nuestro banco de trabajo lee registros LAS, DLIS y CSV junto con los levantamientos direccionales,
+  calcula la trayectoria del pozo con el método de curvatura mínima y despliega los registros en pistas
+  estándar en MD, TVD o TVDSS. Sobre esa base corre petrofísica y aprendizaje automático informado por
+  la física que dependen de la profundidad vertical verdadera."
+  problem: "Los registros de pozo suelen interpretarse solo en profundidad medida (MD), lo que distorsiona
+  espesores, saturación, presión de poro y volumetría en pozos desviados. Sin una trayectoria consistente
+  y sin migrar los registros a TVD/TVDSS, la petrofísica arrastra sesgos y los cálculos dependientes de
+  la profundidad vertical pierden trazabilidad."
+  inputs:
+    - "Registros en LAS 2.0/3.0, DLIS, CSV o Excel (GR, ILD/LLD/AT90, RHOB/RHOZ, NPHI/TNPH, DT/DTC/DTCO, entre otros mnemonics reconocidos)"
+    - "Levantamiento direccional en CSV, tabulado, separado por comas con coma decimal, reportes de ancho fijo o Excel (MD, inclinación y azimut)"
+    - "Elevación de mesa rotaria, lámina de agua y azimut de sección vertical para el despliegue"
+    - "Topes de formación en CSV (nombre + TVDSS, o MD, o TVD)"
+    - "Archivos de pozo con mnemonics reconocidos; metros convertidos a pies; frame DLIS elegido al abrir"
+  outputs:
+    - "Trayectoria con TVD, TVDSS, N/S, E/W y dogleg por estación, usando curvatura mínima, tangencial balanceada o tangencial"
+    - "Registros en pistas estándar en MD, TVD o TVDSS (GR, ILD, MSFL, RHOB, NPHI, DT, VSH, PHIE, SW, PAY, DT_SYN)"
+    - "Sónica sintética DT_SYN que rellena lavados y tramos sin herramienta, con física + aprendizaje automático sobre el residual"
+    - "Exportes en CSV, LAS (con curvas TVD y TVDSS), Excel y PNG; informe y gráficos de registros"
+  benefits:
+    - "Espesores, presión de poro y volumetría sin el sesgo de la desviación"
+    - "Decisiones trazables: cada curva queda indexada por MD, TVD y TVDSS"
+    - "Petrofísica y sónica sintética donde el registro falta (lavados, intervalos sin herramienta)"
+    - "Integración directa con el flujo de trabajo de Geopetrolitix IA"
+  evidence:
+    - "Demo sintética disponible bajo solicitud: pozo GPX-DEV-1 con capas planas en TVDSS y sección de lutitas sobrepresurizada."
+    - "Reducción del RMSE de sónica sintética de 4,3 a 2,2 µs/ft (física + ML sobre el residual) frente a 4,3 µs/ft del modelo puramente físico."
+  tech:
+    - "Método de curvatura mínima (y variantes tangencial balanceada y tangencial), verificado contra geometría exacta (holds rectos y arcos de construcción constante)"
+    - "Petrofísica clásica: Larionov (VSH), Archie (SW), Wyllie (sónico) y Eaton (presión de poro)"
+    - "Aprendizaje automático informado por la física: tendencia de compactación por TVD más ML sobre el residual"
+    - "Trazabilidad por variable y por estación del levantamiento"
+en:
+  tagline: "Well logs in true vertical depth, with minimum curvature and physics-informed machine learning."
+  intro: "Our workbench reads LAS, DLIS and CSV logs together with directional surveys, computes the well
+  path with the minimum curvature method, and displays logs on standard tracks in MD, TVD or TVDSS.
+  On that basis it runs petrophysics and physics-informed machine learning that depend on true vertical depth."
+  problem: "Well logs are often interpreted in measured depth (MD) only, which distorts thicknesses,
+  saturation, pore pressure and volumetrics in deviated wells. Without a consistent trajectory and
+  without migrating logs to TVD/TVDSS, petrophysics carries biases and depth-dependent calculations lose traceability."
+  inputs:
+    - "Logs in LAS 2.0/3.0, DLIS, CSV or Excel (GR, ILD/LLD/AT90, RHOB/RHOZ, NPHI/TNPH, DT/DTC/DTCO, among other recognised mnemonics)"
+    - "Directional survey in CSV, tab-separated, comma-with-decimal, fixed-width reports or Excel (MD, inclination, azimuth)"
+    - "KB elevation, water depth and vertical-section azimuth for display"
+    - "Formation tops in CSV (name + TVDSS, or MD, or TVD)"
+    - "Well files with recognised mnemonics; metres converted to feet; DLIS frame chosen on open"
+  outputs:
+    - "Trajectory with TVD, TVDSS, N/S, E/W and dogleg per station, using minimum curvature, balanced tangential or tangential"
+    - "Logs on standard tracks in MD, TVD or TVDSS (GR, ILD, MSFL, RHOB, NPHI, DT, VSH, PHIE, SW, PAY, DT_SYN)"
+    - "Synthetic sonic DT_SYN filling washouts and intervals with no tool, using physics + machine learning on the residual"
+    - "Exports in CSV, LAS (with TVD and TVDSS curves), Excel and PNG; report and log plots"
+  benefits:
+    - "Thicknesses, pore pressure and volumetrics without deviation bias"
+    - "Traceable decisions: every curve is indexed by MD, TVD and TVDSS"
+    - "Petrophysics and synthetic sonic where the log is missing (washouts, intervals with no tool)"
+    - "Direct integration with the Geopetrolitix IA workflow"
+  evidence:
+    - "Synthetic demo available on request: well GPX-DEV-1 with flat layers in TVDSS and an overpressured shale section."
+    - "Synthetic sonic RMSE reduced from 4.3 to 2.2 µs/ft (physics + ML on the residual) versus 4.3 µs/ft for the purely physics model."
+  tech:
+    - "Minimum curvature method (and balanced-tangential and tangential variants), unit-tested against exact geometry (straight holds and constant-build arcs)"
+    - "Classical petrophysics: Larionov (VSH), Archie (SW), Wyllie (sonic) and Eaton (pore pressure)"
+    - "Physics-informed machine learning: TVD compaction trend plus ML on the residual"
+    - "Per-variable and per-survey-station traceability"
