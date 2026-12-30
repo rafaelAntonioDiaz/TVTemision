@@ -309,7 +309,23 @@ body {
     .navbar-gpl .subtitle-contrast { display: none; }
 
 }
-/* Encuadre para fotos del equipo */
-.team-photo {
-    object-position: center 20%;
+
+.team-photo-wrap {
+    width: 150px;
+    height: 190px;
+    border-radius: 18px;
+    overflow: hidden;
+    margin: 1.5rem auto 0;
+    background: #eef2f5;
+    flex-shrink: 0;
+}
+
+.team-photo-wrap .team-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: center var(--pos-y, 20%);
+    transform: scale(var(--zoom, 1));
+    transform-origin: 50% var(--origin-y, 30%);
+    display: block;
 }

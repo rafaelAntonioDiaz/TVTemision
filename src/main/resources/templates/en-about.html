@@ -23,13 +23,17 @@
         <div class="container">
             <div class="row g-4 justify-content-center">
 
-                <!-- Pablo Guillén - CTO (Left)-->
+                <!-- Pablo Guillén - CTO (Left) -->
                 <div class="col-lg-4 col-md-6">
                     <div class="card h-100 shadow-sm border-0 text-center">
-                        <img th:src="@{/images/pablo_guillen.webp}"
-                             class="card-img-top rounded-circle mx-auto mt-4"
-                             alt="PhD. Pablo Guillén"
-                             style="width: 160px; height: 160px; object-fit: cover;"/>
+
+                        <div class="team-photo-wrap"
+                             style="--zoom: 1; --pos-y: 20%; --origin-y: 30%;">
+                            <img th:src="@{/images/pablo_guillen.webp}"
+                                 class="team-photo"
+                                 alt="PhD. Pablo Guillén"/>
+                        </div>
+
                         <div class="card-body">
                             <h4 class="card-title mb-1">PhD. Pablo Guillén</h4>
                             <p class="text-muted mb-2">CTO - Technical Leader</p>
@@ -44,13 +48,17 @@
                     </div>
                 </div>
 
-
                 <!-- Rafael Díaz - CEO (Center) -->
                 <div class="col-lg-4 col-md-6">
                     <div class="card h-100 shadow-sm border-0 text-center border-primary" style="border-width: 2px !important;">
-                        <img th:src="@{/images/rafael_diaz.webp}"
-                             class="card-img-top rounded-circle mx-auto mt-4 team-photo"                             alt="Rafael Díaz"
-                             style="width: 160px; height: 160px; object-fit: cover;"/>
+
+                        <div class="team-photo-wrap"
+                             style="--zoom: 1.32; --pos-y: 0%; --origin-y: 0%;">
+                            <img th:src="@{/images/rafael_diaz.webp}"
+                                 class="team-photo"
+                                 alt="Rafael Díaz"/>
+                        </div>
+
                         <div class="card-body">
                             <h4 class="card-title mb-1">B.Sc. Rafael Díaz</h4>
                             <p class="text-muted mb-2">CEO - Executive Leader</p>

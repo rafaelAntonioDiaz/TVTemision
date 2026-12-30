@@ -23,13 +23,17 @@
         <div class="container">
             <div class="row g-4 justify-content-center">
 
-                <!-- Pablo Guillén - CTO (Izquierda)-->
+                <!-- Pablo Guillén - CTO (Izquierda) -->
                 <div class="col-lg-4 col-md-6">
                     <div class="card h-100 shadow-sm border-0 text-center">
-                        <img th:src="@{/images/pablo_guillen.webp}"
-                             class="card-img-top rounded-circle mx-auto mt-4"
-                             alt="Dr. Pablo Guillén"
-                             style="width: 160px; height: 160px; object-fit: cover;"/>
+
+                        <div class="team-photo-wrap"
+                             style="--zoom: 1; --pos-y: 20%; --origin-y: 30%;">
+                            <img th:src="@{/images/pablo_guillen.webp}"
+                                 class="team-photo"
+                                 alt="Dr. Pablo Guillén"/>
+                        </div>
+
                         <div class="card-body">
                             <h4 class="card-title mb-1">Dr. Pablo Guillén</h4>
                             <p class="text-muted mb-2">CTO - Líder Tecnológico</p>
@@ -50,12 +54,17 @@
                 </div>
                 <!-- Rafael Díaz - CEO (Centro) -->
                 <div class="col-lg-4 col-md-6">
-                    <div class="card h-100 shadow-sm border-0 text-center border-primary" style="border-width: 2px !important;">
-                        <img th:src="@{/images/rafael_diaz.webp}"
-                             class="card-img-top rounded-circle mx-auto mt-4 team-photo"                             alt="Rafael Díaz"
-                             style="width: 160px; height: 160px; object-fit: cover;"/>
+                    <div class="card h-100 shadow-sm border-0 text-center">
+
+                        <div class="team-photo-wrap"
+                             style="--zoom: 1.32; --pos-y: 0%; --origin-y: 0%;">
+                            <img th:src="@{/images/rafael_diaz.webp}"
+                                 class="team-photo"
+                                 alt="Rafael Díaz"/>
+                        </div>
+
                         <div class="card-body">
-                            <h4 class="card-title mb-1">Ing. Rafael Díaz </h4>
+                            <h4 class="card-title mb-1">Ing. Rafael Díaz</h4>
                             <p class="text-muted mb-2">CEO - Líder Ejecutivo</p>
                             <p class="card-text small">
                                 Ingeniero de Petróleos con más de 30 años de experiencia y certificado PMP.
